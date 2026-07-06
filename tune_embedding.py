@@ -13,8 +13,7 @@ from sklearn.model_selection import GroupShuffleSplit
 from transformers import AutoTokenizer
 
 
-# 나중에 F2LLM / C2LLM까지 확장할 수 있게 모델 설정을 분리해둠.
-# 우선 테스트는 Gemma 하나만 실행.
+
 MODEL_CONFIGS = [
     {
         "tag": "embeddinggemma_300m",
